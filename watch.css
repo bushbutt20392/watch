@@ -1,0 +1,112 @@
+
+body{
+    width: 100%;
+}
+.product{
+    border: 1px solid blue;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.left{
+    border: 2px solid blue;
+    width: 100%;
+}
+.right{
+    border: 2px solid blue;
+    width: 100%;
+    padding: 33px;
+}
+span{
+    border: 10px;
+    border-radius: 2px;
+    border-color: gray;
+    gap: 20px;
+}
+.price{
+    gap:10px;
+    display: flexbox;
+}
+.price span{
+    background-color: lightgreen;
+    width: 100%;
+}
+.cut-p{
+    text-decoration: line-through;
+    background-color: lightgreen;
+    border: light black;
+    margin-left: 5px;
+}
+.OFF{
+    background-color: lightgreen;
+    border: light black;
+    margin-left: 5px;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+h1{
+    font-family: "Oxanium", sans-serif;
+    text-decoration: underline;
+    align-items: center;
+}
+h3{
+     font-family: "Bebas Neue", sans-serif;
+     align-items: center;
+}
+p{
+    font-family: "Oxanium", sans-serif;
+    align-items: center;
+}
+.Add{
+    width: 400px;
+    align-items: center;
+    margin-right: 50px;
+    margin-left: 50px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: larger;
+}
+.btn{
+    width: 100px;
+    align-items: center;
+    display: block;
+    margin: auto;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    font-size: small;
+}
+
+
+@media only screen and (max-width:786px){
+    .product{
+        width: 100%;
+        background-color: orange;
+        flex-direction: column;
+        text-align: center;
+    }
+    .right{
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+}
+@media only screen and (min-width:787) and (max-width:992px){
+    .product{
+        width: 100%;
+        background-color: red;
+        flex-direction: column;
+        text-align: center;
+    }
+    .right{
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+}
+
+/*<786px, 787px, 992px, 1200px*/

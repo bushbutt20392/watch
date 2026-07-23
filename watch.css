@@ -61,7 +61,7 @@ p{
     align-items: center;
 }
 .Add{
-    width: 400px;
+    width: 2oopx;
     align-items: center;
     margin-right: 50px;
     margin-left: 50px;
@@ -95,9 +95,9 @@ p{
         box-sizing: border-box;
     }
 }
-@media only screen and (min-width:787) and (max-width:992px){
+@media only screen and (min-width:787px) and (max-width:992px){
     .product{
-        width: 100%;
+        
         background-color: red;
         flex-direction: column;
         text-align: center;
